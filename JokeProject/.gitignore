@@ -1,0 +1,21 @@
+# Node dependencies
+node_modules/
+
+# Environment files
+.env
+
+# Build output
+dist/
+
+# Public build files
+public/*.js
+
+# Logs
+npm-debug.log*
+
+# TypeScript
+*.tsbuildinfo
+
+# OS files
+.DS_Store
+Thumbs.db
